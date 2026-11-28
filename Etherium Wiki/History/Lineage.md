@@ -1,0 +1,37 @@
+---
+tags:
+  - History
+icon: EmLineage
+---
+# Lineage
+- 1st Empress - Xion
+	- Was blessed by the [[Etherium]] to hold a large amount of ether.
+	- United the scattered people of Annadine after [[The Great Shattering]]. 
+- 2nd Empress - Edreale
+	- Created the original Defense Order
+	- Discovered the birthing problem
+- 3rd Empress - Celeana
+	- Solved the birthing problem
+		- Created the custom of [[Bringing]]
+- 4th Empress - Haera
+	- Created a floating forrest on Mi'kan to protect local wildlife and vegetation from the expanding farm lands
+		- Later named the [[Floating Forest of Haera]]
+- 5th Empress - Ara
+	- Instituted the [[Caste]] system
+- 6th Empress - Aretha
+	- [[Civil War]]
+	- Constructed and moved the empire's capital from [[A'kan]] to [[Exalos]]
+	- Created the [[Council of Elders]] to give a voice to the people
+- 7th Empress - Odessa
+	- 1st attack by a hostile alien race
+	- Divided the Defense Order between the moons, creating the three Defense Orders:
+		- [[A'kan Defense Order]]
+		- [[Reshi'kan Defense Order]]
+		- [[Mi'kan Defense Order]]
+- 8th Empress - Ishidore
+	- Created a unified school on Exalos to try to prevent more infighting and bad blood between the moons
+- 9th Empress - Ahshala
+	- 2nd big attack by a hostile alien race
+		- Ahshala was killed in this attack
+- 10th Empress - Ansha
+	- Current reining Empress
